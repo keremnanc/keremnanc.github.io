@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanted City: Police Chase 3D</title>
+<meta name="description" content="Wanted City is a police chase game for phones. Smash through a 3D city, raise your wanted level and stay ahead of the cops.">
+<meta property="og:title" content="Wanted City: Police Chase 3D">
+<meta property="og:description" content="Smash through a 3D city, raise your wanted level and stay ahead of the cops.">
+<meta property="og:image" content="https://keremnanc.github.io/wanted-city/img/share.jpg">
+<meta property="og:url" content="https://keremnanc.github.io/wanted-city/">
+<meta name="theme-color" content="#141d38">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(../font/barlow-400.ttf)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(../font/barlow-600.ttf)}
+@font-face{font-family:BarlowCond;font-weight:700;font-style:italic;font-display:swap;src:url(../font/barlow-cond-700i.ttf)}
+:root{--night:#141d38;--panel:#1f2b50;--text:#f3f5fb;--dim:#b4bfda;--yellow:#ffd23a;--red:#f2564e;--blue:#3b9bea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--text);font:400 1.125rem/1.6 Barlow,system-ui,sans-serif}
+html[lang=en] [lang=tr],html[lang=tr] [lang=en]{display:none}
+a{color:var(--yellow);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.hero{position:relative}
+.hero img{display:block;width:100%;height:min(74vh,56.25vw);object-fit:cover;object-position:50% 45%}
+.lights{height:8px;background:linear-gradient(90deg,var(--red) 50%,var(--blue) 50%)}
+.switch{position:absolute;top:1rem;right:1rem;min-height:44px;padding:0 1rem;border:0;background:rgba(20,29,56,.88);color:var(--text);font:600 1rem Barlow,sans-serif;cursor:pointer}
+.switch:hover{color:var(--yellow)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+.intro{display:grid;grid-template-columns:5fr 6fr;gap:1.5rem 4rem;padding-top:3rem;padding-bottom:3.5rem;align-items:start}
+.name{display:flex;gap:1rem;align-items:center;margin:0 0 1.25rem;font-weight:600;line-height:1.3}
+.name img{width:72px;height:72px;border-radius:16px}
+h1{margin:0;font:italic 700 clamp(2.4rem,5.4vw,4.2rem)/1 BarlowCond,Impact,sans-serif;text-transform:uppercase;text-wrap:balance}
+.intro p{margin:0 0 1rem;max-width:60ch}
+.get{display:inline-block;margin-top:.5rem;padding:.7rem 1.8rem .7rem 1.1rem;background:var(--yellow);color:#1a1c2c;font-weight:600;text-decoration:none;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.get:hover{background:#ffe07a}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.shots img{display:block;width:100%;height:auto;background:var(--panel)}
+footer{margin-top:4rem;background:var(--panel)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem;color:var(--dim)}
+footer a{display:inline-block;padding:.5rem 0}
+footer span{margin-right:auto}
+@media(max-width:720px){.hero img{height:auto;aspect-ratio:4/3}.intro,.shots{grid-template-columns:1fr}.intro{padding-top:2rem;padding-bottom:2.5rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="img/hero.jpg" width="1920" height="1080" alt="An orange car smashes through a police roadblock in Wanted City.">
+<button class="switch" type="button"><span lang="en">Türkçe</span><span lang="tr">English</span></button>
+<div class="lights"></div>
+</header>
+<main class="wrap">
+<section class="intro">
+<div>
+<div class="name"><img src="img/icon.png" width="256" height="256" alt=""><div>Wanted City:<br>Police Chase 3D</div></div>
+<h1><span lang="en">Break the city. Lose the cops.</span><span lang="tr">Şehri dağıt. Polisi atlat.</span></h1>
+</div>
+<div>
+<p><span lang="en">Every stall, fence and police car you smash pays cash and raises your wanted level. First come patrol cars, then SWAT trucks, helicopters and the army.</span><span lang="tr">Parçaladığın her tezgah, çit ve polis arabası para kazandırır ve aranma seviyeni yükseltir. Önce devriye arabaları gelir, sonra SWAT kamyonları, helikopterler ve ordu.</span></p>
+<p><span lang="en">Or switch sides: catch suspects as a police officer, put out fires, win street races, and play Cops &amp; Robbers online with friends.</span><span lang="tr">İstersen taraf değiştir: polis olup şüphelileri yakala, yangın söndür, sokak yarışlarını kazan, arkadaşlarınla internetten Polis &amp; Soyguncu oyna.</span></p>
+<p><span lang="en">Free to play, with ads and optional purchases.</span><span lang="tr">Ücretsiz oynanır; reklam ve isteğe bağlı satın alma içerir.</span></p>
+<a class="get" href="https://play.google.com/store/apps/details?id=com.koft.wantedcity"><span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span></a>
+</div>
+</section>
+<section class="shots">
+<img data-s="cops" src="img/cops_en.jpg" width="1280" height="720" alt="Police cars thrown into the air in a crash">
+<img data-s="race" src="img/race_en.jpg" width="1280" height="720" loading="lazy" alt="A street race at night">
+<img data-s="swat" src="img/swat_en.jpg" width="1280" height="720" loading="lazy" alt="SWAT and helicopters closing in">
+<img data-s="train" src="img/train_en.jpg" width="1280" height="720" loading="lazy" alt="A car breaking through a level crossing as a train passes">
+<img data-s="forest" src="img/forest_en.jpg" width="1280" height="720" loading="lazy" alt="A truck smashing through a forest">
+<img data-s="police" src="img/police_en.jpg" width="1280" height="720" loading="lazy" alt="Playing as the police and stopping a suspect">
+</section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 KOFT</span>
+<a href="https://sites.google.com/view/wantedcity-privacy/home"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a>
+</div></footer>
+<script>
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-s]').forEach(function(i){i.src='img/'+i.dataset.s+'_'+l+'.jpg'})}
+if((navigator.language||'').toLowerCase().indexOf('tr')===0)setLang('tr');
+document.querySelector('.switch').onclick=function(){setLang(document.documentElement.lang==='tr'?'en':'tr')};
+</script>
+</body>
+</html>
