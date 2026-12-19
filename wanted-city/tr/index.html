@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanted City: Polis Kovalamaca ve Polisten Kaçma Oyunu</title>
+<meta name="description" content="İnternetsiz oynanan polisten kaçma oyunu. Arabaları parçala, aranma seviyeni yükselt, 6 kişiye kadar hırsız polis oyna.">
+<link rel="canonical" href="https://keremnanc.github.io/wanted-city/tr/">
+<link rel="alternate" hreflang="en" href="https://keremnanc.github.io/wanted-city/">
+<link rel="alternate" hreflang="tr" href="https://keremnanc.github.io/wanted-city/tr/">
+<link rel="alternate" hreflang="x-default" href="https://keremnanc.github.io/wanted-city/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wanted City: Polis Kovalamaca ve Polisten Kaçma Oyunu">
+<meta property="og:description" content="İnternetsiz oynanan polisten kaçma oyunu. Arabaları parçala, aranma seviyeni yükselt, 6 kişiye kadar hırsız polis oyna.">
+<meta property="og:image" content="https://keremnanc.github.io/wanted-city/img/share.jpg">
+<meta property="og:url" content="https://keremnanc.github.io/wanted-city/tr/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Wanted City: Polis Kovalamaca", "url": "https://keremnanc.github.io/wanted-city/tr/", "image": "https://keremnanc.github.io/wanted-city/img/share.jpg", "inLanguage": "tr", "operatingSystem": "Android", "applicationCategory": "GameApplication", "genre": ["Action", "Racing"], "playMode": ["SinglePlayer", "MultiPlayer"], "description": "Android için polis kovalamaca oyunu. Arabaları parçala, polisten kaç, internetsiz oyna ya da internetten hırsız polis oyna.", "author": {"@type": "Organization", "name": "KOFT"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": "https://play.google.com/store/apps/details?id=com.koft.wantedcity"}</script>
+<meta name="theme-color" content="#141d38">
+<link rel="icon" href="../img/icon.png">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(../../font/barlow-400.ttf)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(../../font/barlow-600.ttf)}
+@font-face{font-family:BarlowCond;font-weight:700;font-style:italic;font-display:swap;src:url(../../font/barlow-cond-700i.ttf)}
+:root{--night:#141d38;--panel:#1f2b50;--text:#f3f5fb;--dim:#b4bfda;--yellow:#ffd23a;--red:#f2564e;--blue:#3b9bea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--text);font:400 1.125rem/1.6 Barlow,system-ui,sans-serif}
+a{color:var(--yellow);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.hero{position:relative}
+.hero img{display:block;width:100%;height:min(74vh,56.25vw);object-fit:cover;object-position:50% 45%}
+.lights{height:8px;background:linear-gradient(90deg,var(--red) 50%,var(--blue) 50%)}
+.switch{position:absolute;top:1rem;right:1rem;min-height:44px;padding:0 1rem;border:0;background:rgba(20,29,56,.88);color:var(--text);font:600 1rem/44px Barlow,sans-serif;text-decoration:none}
+.switch:hover{color:var(--yellow)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+.intro{display:grid;grid-template-columns:5fr 6fr;gap:1.5rem 4rem;padding-top:3rem;padding-bottom:3.5rem;align-items:start}
+.name{display:flex;gap:1rem;align-items:center;margin:0 0 1.25rem;font-weight:600;line-height:1.3}
+.name img{width:72px;height:72px;border-radius:16px}
+h1{margin:0;font:italic 700 clamp(2.4rem,5.4vw,4.2rem)/1 BarlowCond,Impact,sans-serif;text-transform:uppercase;text-wrap:balance}
+.intro p{margin:0 0 1rem;max-width:60ch}
+.get{display:inline-block;margin-top:.5rem;padding:.7rem 1.8rem .7rem 1.1rem;background:var(--yellow);color:#1a1c2c;font-weight:600;text-decoration:none;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.get:hover{background:#ffe07a}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.shots img{display:block;width:100%;height:auto;background:var(--panel)}
+.faq{max-width:65ch;margin-top:3.5rem}
+.faq h2{margin:2rem 0 .4rem;font:600 1.35rem/1.3 Barlow,system-ui,sans-serif}
+.faq p{margin:0}
+footer{margin-top:4rem;background:var(--panel)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem;color:var(--dim)}
+footer a{display:inline-block;padding:.5rem 0}
+footer span{margin-right:auto}
+@media(max-width:720px){.hero img{height:auto;aspect-ratio:4/3}.intro,.shots{grid-template-columns:1fr}.intro{padding-top:2rem;padding-bottom:2.5rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="../img/hero.jpg" width="1920" height="1080" alt="Turuncu araba polis barikatını yarıp geçiyor">
+<a class="switch" hreflang="en" href="../">English</a>
+<div class="lights"></div>
+</header>
+<main class="wrap">
+<section class="intro">
+<div>
+<div class="name"><img src="../img/icon.png" width="256" height="256" alt=""><div>Wanted City:<br>Polis Kovalamaca</div></div>
+<h1>Şehri dağıt. Polisi atlat.</h1>
+</div>
+<div>
+<p>Parçaladığın her tezgah, çit ve polis arabası para kazandırır ve aranma seviyeni yükseltir. Önce devriye arabaları gelir, sonra SWAT kamyonları, helikopterler ve ordu.</p>
+<p>İstersen taraf değiştir: polis olup şüphelileri yakala, yangın söndür, sokak yarışlarını kazan, arkadaşlarınla internetten Polis &amp; Soyguncu oyna.</p>
+<p>Ücretsiz oynanır; reklam ve isteğe bağlı satın alma içerir.</p>
+<a class="get" href="https://play.google.com/store/apps/details?id=com.koft.wantedcity&amp;hl=tr">Google Play'den indir</a>
+</div>
+</section>
+<section class="shots">
+<img src="../img/cops_tr.jpg" width="1280" height="720" alt="Çarpışmada havaya uçan polis arabaları">
+<img src="../img/race_tr.jpg" width="1280" height="720" loading="lazy" alt="Gece sokak yarışı">
+<img src="../img/swat_tr.jpg" width="1280" height="720" loading="lazy" alt="SWAT ve helikopterler yaklaşıyor">
+<img src="../img/train_tr.jpg" width="1280" height="720" loading="lazy" alt="Tren geçerken hemzemin geçidi kıran araba">
+<img src="../img/forest_tr.jpg" width="1280" height="720" loading="lazy" alt="Ormanı yarıp geçen kamyonet">
+<img src="../img/police_tr.jpg" width="1280" height="720" loading="lazy" alt="Polis olarak şüpheliyi durdurma">
+</section>
+<section class="faq">
+<h2>Wanted City internetsiz oynanır mı?</h2>
+<p>Evet. Aranıyor, Serbest Sürüş ve Kariyer modları internetsiz çalışır. Çevrim içi maçlar ve dünya sıralaması için internet gerekir.</p>
+<h2>Hırsız polis modu nasıl oynanır?</h2>
+<p>6 kişiye kadar hızlı eşleşmeyle ya da oda koduyla girilir. Soyguncular para çantalarını sığınağa taşır, polisler süre bitmeden onlara çarpıp yakalar.</p>
+<h2>Hangi arabalar var?</h2>
+<p>Şehir arabaları, kamyonetler ve alev egzozlu süper arabalar. Garajda motoru, turboyu, yol tutuşu ve zırhı geliştirip rengini seçebilirsin.</p>
+</section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 KOFT</span>
+<a href="https://sites.google.com/view/wantedcity-privacy/home">Gizlilik politikası</a>
+</div></footer>
+</body>
+</html>
